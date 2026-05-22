@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://daikhovianey1-code.github.io/crochette14/sitemap.xml
